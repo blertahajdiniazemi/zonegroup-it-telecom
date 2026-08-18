@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img">
+<defs>
+  <linearGradient id="bgf" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#121A2C"/>
+    <stop offset="100%" stop-color="#0A1020"/>
+  </linearGradient>
+  <radialGradient id="glowf" cx="50%" cy="34%" r="62%">
+    <stop offset="0%" stop-color="#4F78E8" stop-opacity="0.22"/>
+    <stop offset="60%" stop-color="#4F78E8" stop-opacity="0.05"/>
+    <stop offset="100%" stop-color="#0A1020" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="runf" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#4F78E8"/>
+    <stop offset="100%" stop-color="#91B5FF"/>
+  </linearGradient>
+  <pattern id="gridf" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#91B5FF" stroke-opacity="0.06" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="800" height="560" fill="url(#bgf)"/>
+<rect width="800" height="560" fill="url(#gridf)"/>
+<rect width="800" height="560" fill="url(#glowf)"/>
+<rect x="66" y="80" width="668" height="372" rx="14" fill="#16203A" stroke="#91B5FF" stroke-opacity="0.2"/>
+<rect x="78" y="92" width="644" height="348" rx="8" fill="#121A2C" stroke="#91B5FF" stroke-opacity="0.3"/>
+<rect x="78" y="92" width="644" height="4" rx="2" fill="url(#runf)"/>
+<text x="96" y="122" font-family="IBM Plex Mono, monospace" font-size="12" fill="#91B5FF" fill-opacity="0.7" text-anchor="start" letter-spacing="0.12em">SPLICE TRAY  ·  SM  ·  12F</text>
+<path d="M198 280 a74 74 0 0 1 148 0 a74 74 0 0 1 -148 0" fill="none" stroke="#91B5FF" stroke-opacity="0.50" stroke-width="1.8"/>
+<path d="M198 280 a87 87 0 0 1 174 0 a87 87 0 0 1 -174 0" fill="none" stroke="#91B5FF" stroke-opacity="0.42" stroke-width="1.8"/>
+<path d="M198 280 a100 100 0 0 1 200 0 a100 100 0 0 1 -200 0" fill="none" stroke="#91B5FF" stroke-opacity="0.34" stroke-width="1.8"/>
+<path d="M198 280 a113 113 0 0 1 226 0 a113 113 0 0 1 -226 0" fill="none" stroke="#91B5FF" stroke-opacity="0.26" stroke-width="1.8"/>
+<rect x="324" y="240" width="152" height="76" rx="6" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.35"/>
+<rect x="336" y="252" width="128" height="5" rx="2.5" fill="#4F78E8" fill-opacity="0.35"/>
+<rect x="336" y="263" width="128" height="5" rx="2.5" fill="#4F78E8" fill-opacity="0.55"/>
+<rect x="336" y="274" width="128" height="5" rx="2.5" fill="#4F78E8" fill-opacity="0.75"/>
+<rect x="336" y="285" width="128" height="5" rx="2.5" fill="#4F78E8" fill-opacity="0.35"/>
+<rect x="336" y="296" width="128" height="5" rx="2.5" fill="#4F78E8" fill-opacity="0.55"/>
+<rect x="336" y="307" width="128" height="5" rx="2.5" fill="#4F78E8" fill-opacity="0.75"/>
+<text x="400" y="332" font-family="IBM Plex Mono, monospace" font-size="10" fill="#91B5FF" fill-opacity="0.6" text-anchor="middle" letter-spacing="0.12em">SPLICE HOLDER</text>
+<rect x="614" y="148" width="88" height="238" rx="6" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.3"/>
+<rect x="628" y="166" width="60" height="17" rx="3" fill="#16203A" stroke="#91B5FF" stroke-opacity="0.4"/>
+<rect x="632" y="170" width="30" height="9" rx="2" fill="#91B5FF" fill-opacity="0.8"/>
+<path d="M476 270 C524 270, 544 175, 628 175" fill="none" stroke="#91B5FF" stroke-opacity="0.40" stroke-width="1.6"/>
+<rect x="628" y="194" width="60" height="17" rx="3" fill="#16203A" stroke="#91B5FF" stroke-opacity="0.4"/>
+<rect x="632" y="198" width="30" height="9" rx="2" fill="#91B5FF" fill-opacity="0.8"/>
+<path d="M476 270 C524 270, 544 203, 628 203" fill="none" stroke="#91B5FF" stroke-opacity="0.40" stroke-width="1.6"/>
+<rect x="628" y="222" width="60" height="17" rx="3" fill="#16203A" stroke="#91B5FF" stroke-opacity="0.4"/>
+<rect x="632" y="226" width="30" height="9" rx="2" fill="#91B5FF" fill-opacity="0.8"/>
+<path d="M476 270 C524 270, 544 231, 628 231" fill="none" stroke="#91B5FF" stroke-opacity="0.40" stroke-width="1.6"/>
+<rect x="628" y="250" width="60" height="17" rx="3" fill="#16203A" stroke="#91B5FF" stroke-opacity="0.4"/>
+<rect x="632" y="254" width="30" height="9" rx="2" fill="#91B5FF" fill-opacity="0.8"/>
+<path d="M476 270 C524 270, 544 259, 628 259" fill="none" stroke="#91B5FF" stroke-opacity="0.40" stroke-width="1.6"/>
+<rect x="628" y="278" width="60" height="17" rx="3" fill="#16203A" stroke="#91B5FF" stroke-opacity="0.4"/>
+<rect x="632" y="282" width="30" height="9" rx="2" fill="#91B5FF" fill-opacity="0.8"/>
+<path d="M476 270 C524 270, 544 287, 628 287" fill="none" stroke="#91B5FF" stroke-opacity="0.40" stroke-width="1.6"/>
+<rect x="628" y="306" width="60" height="17" rx="3" fill="#16203A" stroke="#91B5FF" stroke-opacity="0.4"/>
+<rect x="632" y="310" width="30" height="9" rx="2" fill="#91B5FF" fill-opacity="0.8"/>
+<path d="M476 270 C524 270, 544 315, 628 315" fill="none" stroke="#91B5FF" stroke-opacity="0.40" stroke-width="1.6"/>
+<rect x="628" y="334" width="60" height="17" rx="3" fill="#16203A" stroke="#91B5FF" stroke-opacity="0.4"/>
+<rect x="632" y="338" width="30" height="9" rx="2" fill="#91B5FF" fill-opacity="0.22"/>
+<path d="M476 270 C524 270, 544 343, 628 343" fill="none" stroke="#91B5FF" stroke-opacity="0.15" stroke-width="1.6"/>
+<rect x="628" y="362" width="60" height="17" rx="3" fill="#16203A" stroke="#91B5FF" stroke-opacity="0.4"/>
+<rect x="632" y="366" width="30" height="9" rx="2" fill="#91B5FF" fill-opacity="0.22"/>
+<path d="M476 270 C524 270, 544 371, 628 371" fill="none" stroke="#91B5FF" stroke-opacity="0.15" stroke-width="1.6"/>
+<text x="658" y="136" font-family="IBM Plex Mono, monospace" font-size="10" fill="#91B5FF" fill-opacity="0.6" text-anchor="middle" letter-spacing="0.12em">LC/APC</text>
+<path d="M40 392 H138 Q188 392 198 354" fill="none" stroke="#91B5FF" stroke-opacity="0.3" stroke-width="9" stroke-linecap="round"/>
+<rect x="112" y="378" width="14" height="28" rx="4" fill="#4F78E8" fill-opacity="0.35" stroke="#91B5FF" stroke-opacity="0.35"/>
+<text x="78" y="500" font-family="IBM Plex Mono, monospace" font-size="12" fill="#91B5FF" fill-opacity="0.55" text-anchor="start" letter-spacing="0.12em">TERMINIM · SPLICING · MATJE E ÇDO FIJEJE</text>
+<path d="M78 512 H404" stroke="url(#runf)" stroke-width="1.5"/>
+</svg>
