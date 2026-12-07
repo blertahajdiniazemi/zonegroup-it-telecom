@@ -61,10 +61,8 @@ window.ZGI18N && ZGI18N.add({
     "Telefon": "Phone",
     "Orari": "Working hours",
     "Emri dhe mbiemri": "Full name",
-    "p.sh. EMRI MBIEMRI": "e.g. FULL NAME",
     "Kompania": "Company",
     "opsionale": "optional",
-    "p.sh. Zone Group": "e.g. Zone Group",
     "Telefoni": "Phone",
     "opsional": "optional",
     "emri@kompania.com": "name@company.com",
@@ -355,6 +353,16 @@ window.ZGI18N && ZGI18N.add({
     "Lloji i objektit:": "Type of site:",
     "Shërbimet:": "Services:",
     "Përshkrimi:": "Description:"
+  },
+  /* Form hints. A hint can share its label's Albanian words yet need
+     other English (label "Full name", hint "First and last name"),
+     so the hints are listed here for the placeholder only. */
+  attributes: {
+    placeholder: {
+      "Emri dhe mbiemri": "First and last name",
+      "Emri i kompanisë": "Company name",
+      "emri@kompania.com": "name@company.com"
+    }
   },
   /* Illustrations that contain Albanian words */
   assets: {
