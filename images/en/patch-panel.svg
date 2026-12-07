@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img">
+<defs>
+  <linearGradient id="bgp" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#121A2C"/>
+    <stop offset="100%" stop-color="#0A1020"/>
+  </linearGradient>
+  <radialGradient id="glowp" cx="50%" cy="34%" r="62%">
+    <stop offset="0%" stop-color="#4F78E8" stop-opacity="0.22"/>
+    <stop offset="60%" stop-color="#4F78E8" stop-opacity="0.05"/>
+    <stop offset="100%" stop-color="#0A1020" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="runp" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#4F78E8"/>
+    <stop offset="100%" stop-color="#91B5FF"/>
+  </linearGradient>
+  <pattern id="gridp" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#91B5FF" stroke-opacity="0.06" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="800" height="560" fill="url(#bgp)"/>
+<rect width="800" height="560" fill="url(#gridp)"/>
+<rect width="800" height="560" fill="url(#glowp)"/>
+<rect x="62" y="122" width="676" height="188" rx="12" fill="#16203A" stroke="#91B5FF" stroke-opacity="0.2"/>
+<rect x="72" y="132" width="656" height="168" rx="6" fill="#121A2C" stroke="#91B5FF" stroke-opacity="0.3"/>
+<rect x="72" y="132" width="656" height="4" rx="2" fill="url(#runp)"/>
+<text x="90" y="164" font-family="IBM Plex Mono, monospace" font-size="12" fill="#91B5FF" fill-opacity="0.7" text-anchor="start" letter-spacing="0.12em">PATCH PANEL  ·  24 PORT  ·  CAT6A</text>
+<circle cx="73" cy="156" r="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.35"/>
+<circle cx="73" cy="264" r="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.35"/>
+<circle cx="727" cy="156" r="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.35"/>
+<circle cx="727" cy="264" r="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.35"/>
+<rect x="112" y="184" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M123 184 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="129" y="228" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">01</text>
+<rect x="119" y="191" width="20" height="17" rx="2" fill="#4F78E8" fill-opacity="0.55"/>
+<rect x="125" y="206" width="8" height="10" rx="2" fill="#4F78E8" fill-opacity="0.8"/>
+<path d="M129 216 V300 Q129 322 221 334" fill="none" stroke="#4F78E8" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="160" y="184" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M171 184 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="177" y="228" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">02</text>
+<rect x="167" y="191" width="20" height="17" rx="2" fill="#91B5FF" fill-opacity="0.55"/>
+<rect x="173" y="206" width="8" height="10" rx="2" fill="#91B5FF" fill-opacity="0.8"/>
+<path d="M177 216 V308 Q177 330 254 342" fill="none" stroke="#91B5FF" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="208" y="184" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M219 184 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="225" y="228" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">03</text>
+<rect x="215" y="191" width="20" height="17" rx="2" fill="#6E93F0" fill-opacity="0.55"/>
+<rect x="221" y="206" width="8" height="10" rx="2" fill="#6E93F0" fill-opacity="0.8"/>
+<path d="M225 216 V316 Q225 338 286 350" fill="none" stroke="#6E93F0" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="256" y="184" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M267 184 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="273" y="228" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">04</text>
+<rect x="304" y="184" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M315 184 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="321" y="228" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">05</text>
+<rect x="311" y="191" width="20" height="17" rx="2" fill="#4F78E8" fill-opacity="0.55"/>
+<rect x="317" y="206" width="8" height="10" rx="2" fill="#4F78E8" fill-opacity="0.8"/>
+<path d="M321 216 V332 Q321 354 352 366" fill="none" stroke="#4F78E8" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="352" y="184" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M363 184 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="369" y="228" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">06</text>
+<rect x="359" y="191" width="20" height="17" rx="2" fill="#91B5FF" fill-opacity="0.55"/>
+<rect x="365" y="206" width="8" height="10" rx="2" fill="#91B5FF" fill-opacity="0.8"/>
+<path d="M369 216 V300 Q369 322 384 334" fill="none" stroke="#91B5FF" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="400" y="184" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M411 184 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="417" y="228" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">07</text>
+<rect x="407" y="191" width="20" height="17" rx="2" fill="#6E93F0" fill-opacity="0.55"/>
+<rect x="413" y="206" width="8" height="10" rx="2" fill="#6E93F0" fill-opacity="0.8"/>
+<path d="M417 216 V308 Q417 330 417 342" fill="none" stroke="#6E93F0" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="448" y="184" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M459 184 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="465" y="228" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">08</text>
+<rect x="496" y="184" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M507 184 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="513" y="228" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">09</text>
+<rect x="503" y="191" width="20" height="17" rx="2" fill="#4F78E8" fill-opacity="0.55"/>
+<rect x="509" y="206" width="8" height="10" rx="2" fill="#4F78E8" fill-opacity="0.8"/>
+<path d="M513 216 V324 Q513 346 482 358" fill="none" stroke="#4F78E8" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="544" y="184" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M555 184 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="561" y="228" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">10</text>
+<rect x="551" y="191" width="20" height="17" rx="2" fill="#91B5FF" fill-opacity="0.55"/>
+<rect x="557" y="206" width="8" height="10" rx="2" fill="#91B5FF" fill-opacity="0.8"/>
+<path d="M561 216 V332 Q561 354 515 366" fill="none" stroke="#91B5FF" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="592" y="184" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M603 184 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="609" y="228" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">11</text>
+<rect x="599" y="191" width="20" height="17" rx="2" fill="#6E93F0" fill-opacity="0.55"/>
+<rect x="605" y="206" width="8" height="10" rx="2" fill="#6E93F0" fill-opacity="0.8"/>
+<path d="M609 216 V300 Q609 322 548 334" fill="none" stroke="#6E93F0" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="640" y="184" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M651 184 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="657" y="228" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">12</text>
+<rect x="112" y="246" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M123 246 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="129" y="290" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">13</text>
+<rect x="119" y="253" width="20" height="17" rx="2" fill="#4F78E8" fill-opacity="0.55"/>
+<rect x="125" y="268" width="8" height="10" rx="2" fill="#4F78E8" fill-opacity="0.8"/>
+<path d="M129 278 V316 Q129 338 221 350" fill="none" stroke="#4F78E8" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="160" y="246" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M171 246 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="177" y="290" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">14</text>
+<rect x="167" y="253" width="20" height="17" rx="2" fill="#91B5FF" fill-opacity="0.55"/>
+<rect x="173" y="268" width="8" height="10" rx="2" fill="#91B5FF" fill-opacity="0.8"/>
+<path d="M177 278 V324 Q177 346 254 358" fill="none" stroke="#91B5FF" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="208" y="246" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M219 246 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="225" y="290" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">15</text>
+<rect x="215" y="253" width="20" height="17" rx="2" fill="#6E93F0" fill-opacity="0.55"/>
+<rect x="221" y="268" width="8" height="10" rx="2" fill="#6E93F0" fill-opacity="0.8"/>
+<path d="M225 278 V332 Q225 354 286 366" fill="none" stroke="#6E93F0" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="256" y="246" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M267 246 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="273" y="290" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">16</text>
+<rect x="304" y="246" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M315 246 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="321" y="290" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">17</text>
+<rect x="311" y="253" width="20" height="17" rx="2" fill="#4F78E8" fill-opacity="0.55"/>
+<rect x="317" y="268" width="8" height="10" rx="2" fill="#4F78E8" fill-opacity="0.8"/>
+<path d="M321 278 V308 Q321 330 352 342" fill="none" stroke="#4F78E8" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="352" y="246" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M363 246 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="369" y="290" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">18</text>
+<rect x="359" y="253" width="20" height="17" rx="2" fill="#91B5FF" fill-opacity="0.55"/>
+<rect x="365" y="268" width="8" height="10" rx="2" fill="#91B5FF" fill-opacity="0.8"/>
+<path d="M369 278 V316 Q369 338 384 350" fill="none" stroke="#91B5FF" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="400" y="246" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M411 246 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="417" y="290" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">19</text>
+<rect x="407" y="253" width="20" height="17" rx="2" fill="#6E93F0" fill-opacity="0.55"/>
+<rect x="413" y="268" width="8" height="10" rx="2" fill="#6E93F0" fill-opacity="0.8"/>
+<path d="M417 278 V324 Q417 346 417 358" fill="none" stroke="#6E93F0" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="448" y="246" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M459 246 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="465" y="290" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">20</text>
+<rect x="496" y="246" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M507 246 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="513" y="290" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">21</text>
+<rect x="503" y="253" width="20" height="17" rx="2" fill="#4F78E8" fill-opacity="0.55"/>
+<rect x="509" y="268" width="8" height="10" rx="2" fill="#4F78E8" fill-opacity="0.8"/>
+<path d="M513 278 V300 Q513 322 482 334" fill="none" stroke="#4F78E8" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="544" y="246" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M555 246 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="561" y="290" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">22</text>
+<rect x="551" y="253" width="20" height="17" rx="2" fill="#91B5FF" fill-opacity="0.55"/>
+<rect x="557" y="268" width="8" height="10" rx="2" fill="#91B5FF" fill-opacity="0.8"/>
+<path d="M561 278 V308 Q561 330 515 342" fill="none" stroke="#91B5FF" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="592" y="246" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M603 246 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="609" y="290" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">23</text>
+<rect x="599" y="253" width="20" height="17" rx="2" fill="#6E93F0" fill-opacity="0.55"/>
+<rect x="605" y="268" width="8" height="10" rx="2" fill="#6E93F0" fill-opacity="0.8"/>
+<path d="M609 278 V316 Q609 338 548 350" fill="none" stroke="#6E93F0" stroke-opacity="0.32" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="640" y="246" width="34" height="30" rx="3" fill="#0A1020" stroke="#91B5FF" stroke-opacity="0.4"/>
+<path d="M651 246 v7 h12 v-7" fill="none" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="657" y="290" font-family="IBM Plex Mono, monospace" font-size="9" fill="#91B5FF" fill-opacity="0.45" text-anchor="middle" letter-spacing="0.06em">24</text>
+<path d="M700 392 H300 Q210 392 176 426" fill="none" stroke="#91B5FF" stroke-opacity="0.30" stroke-width="3" stroke-linecap="round"/>
+<path d="M700 401 H300 Q210 401 176 435" fill="none" stroke="#91B5FF" stroke-opacity="0.27" stroke-width="3" stroke-linecap="round"/>
+<path d="M700 410 H300 Q210 410 176 444" fill="none" stroke="#91B5FF" stroke-opacity="0.24" stroke-width="3" stroke-linecap="round"/>
+<path d="M700 419 H300 Q210 419 176 453" fill="none" stroke="#91B5FF" stroke-opacity="0.21" stroke-width="3" stroke-linecap="round"/>
+<path d="M700 428 H300 Q210 428 176 462" fill="none" stroke="#91B5FF" stroke-opacity="0.18" stroke-width="3" stroke-linecap="round"/>
+<path d="M700 437 H300 Q210 437 176 471" fill="none" stroke="#91B5FF" stroke-opacity="0.15" stroke-width="3" stroke-linecap="round"/>
+<rect x="330" y="384" width="10" height="62" rx="4" fill="#4F78E8" fill-opacity="0.28" stroke="#91B5FF" stroke-opacity="0.3"/>
+<rect x="470" y="384" width="10" height="62" rx="4" fill="#4F78E8" fill-opacity="0.28" stroke="#91B5FF" stroke-opacity="0.3"/>
+<rect x="610" y="384" width="10" height="62" rx="4" fill="#4F78E8" fill-opacity="0.28" stroke="#91B5FF" stroke-opacity="0.3"/>
+<text x="72" y="500" font-family="IBM Plex Mono, monospace" font-size="12" fill="#91B5FF" fill-opacity="0.55" text-anchor="start" letter-spacing="0.12em">EVERY LINE LABELED AND TESTED</text>
+<path d="M72 512 H392" stroke="url(#runp)" stroke-width="1.5"/>
+</svg>

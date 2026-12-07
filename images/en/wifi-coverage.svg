@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img">
+<defs>
+  <linearGradient id="bgw" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#121A2C"/>
+    <stop offset="100%" stop-color="#0A1020"/>
+  </linearGradient>
+  <radialGradient id="gloww" cx="50%" cy="34%" r="62%">
+    <stop offset="0%" stop-color="#4F78E8" stop-opacity="0.22"/>
+    <stop offset="60%" stop-color="#4F78E8" stop-opacity="0.05"/>
+    <stop offset="100%" stop-color="#0A1020" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="runw" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#4F78E8"/>
+    <stop offset="100%" stop-color="#91B5FF"/>
+  </linearGradient>
+  <pattern id="gridw" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#91B5FF" stroke-opacity="0.06" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="800" height="560" fill="url(#bgw)"/>
+<rect width="800" height="560" fill="url(#gridw)"/>
+<rect width="800" height="560" fill="url(#gloww)"/>
+<rect x="64" y="72" width="672" height="416" rx="8" fill="#121A2C" fill-opacity="0.55" stroke="#91B5FF" stroke-opacity="0.28"/>
+<path d="M296 72 V240" stroke="#91B5FF" stroke-opacity="0.24" stroke-width="3" stroke-linecap="round"/>
+<path d="M296 308 V488" stroke="#91B5FF" stroke-opacity="0.24" stroke-width="3" stroke-linecap="round"/>
+<path d="M512 168 V488" stroke="#91B5FF" stroke-opacity="0.24" stroke-width="3" stroke-linecap="round"/>
+<path d="M64 344 H296" stroke="#91B5FF" stroke-opacity="0.24" stroke-width="3" stroke-linecap="round"/>
+<path d="M512 168 H736" stroke="#91B5FF" stroke-opacity="0.24" stroke-width="3" stroke-linecap="round"/>
+<circle cx="180" cy="204" r="168" fill="#4F78E8" fill-opacity="0.05"/>
+<circle cx="180" cy="204" r="118" fill="#4F78E8" fill-opacity="0.07"/>
+<circle cx="180" cy="204" r="68" fill="#4F78E8" fill-opacity="0.1"/>
+<circle cx="180" cy="204" r="168" fill="none" stroke="#91B5FF" stroke-opacity="0.22" stroke-dasharray="5 7"/>
+<circle cx="404" cy="372" r="168" fill="#4F78E8" fill-opacity="0.05"/>
+<circle cx="404" cy="372" r="118" fill="#4F78E8" fill-opacity="0.07"/>
+<circle cx="404" cy="372" r="68" fill="#4F78E8" fill-opacity="0.1"/>
+<circle cx="404" cy="372" r="168" fill="none" stroke="#91B5FF" stroke-opacity="0.22" stroke-dasharray="5 7"/>
+<circle cx="634" cy="240" r="168" fill="#4F78E8" fill-opacity="0.05"/>
+<circle cx="634" cy="240" r="118" fill="#4F78E8" fill-opacity="0.07"/>
+<circle cx="634" cy="240" r="68" fill="#4F78E8" fill-opacity="0.1"/>
+<circle cx="634" cy="240" r="168" fill="none" stroke="#91B5FF" stroke-opacity="0.22" stroke-dasharray="5 7"/>
+<text x="278" y="296" font-family="IBM Plex Mono, monospace" font-size="10" fill="#91B5FF" fill-opacity="0.7" text-anchor="middle" letter-spacing="0.12em">OVERLAP FOR ROAMING</text>
+<circle cx="180" cy="204" r="21" fill="#0A1020" stroke="#4F78E8" stroke-width="2"/>
+<path d="M173 206 a7 7 0 0 1 14 0" fill="none" stroke="#91B5FF" stroke-opacity="0.90" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M168.5 206 a11.5 11.5 0 0 1 23.0 0" fill="none" stroke="#91B5FF" stroke-opacity="0.70" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M164 206 a16 16 0 0 1 32 0" fill="none" stroke="#91B5FF" stroke-opacity="0.50" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="180" cy="210" r="1.8" fill="#91B5FF"/>
+<text x="180" y="244" font-family="IBM Plex Mono, monospace" font-size="10" fill="#91B5FF" fill-opacity="0.75" text-anchor="middle" letter-spacing="0.12em">AP-01</text>
+<circle cx="404" cy="372" r="21" fill="#0A1020" stroke="#4F78E8" stroke-width="2"/>
+<path d="M397 374 a7 7 0 0 1 14 0" fill="none" stroke="#91B5FF" stroke-opacity="0.90" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M392.5 374 a11.5 11.5 0 0 1 23.0 0" fill="none" stroke="#91B5FF" stroke-opacity="0.70" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M388 374 a16 16 0 0 1 32 0" fill="none" stroke="#91B5FF" stroke-opacity="0.50" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="404" cy="378" r="1.8" fill="#91B5FF"/>
+<text x="404" y="412" font-family="IBM Plex Mono, monospace" font-size="10" fill="#91B5FF" fill-opacity="0.75" text-anchor="middle" letter-spacing="0.12em">AP-02</text>
+<circle cx="634" cy="240" r="21" fill="#0A1020" stroke="#4F78E8" stroke-width="2"/>
+<path d="M627 242 a7 7 0 0 1 14 0" fill="none" stroke="#91B5FF" stroke-opacity="0.90" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M622.5 242 a11.5 11.5 0 0 1 23.0 0" fill="none" stroke="#91B5FF" stroke-opacity="0.70" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M618 242 a16 16 0 0 1 32 0" fill="none" stroke="#91B5FF" stroke-opacity="0.50" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="634" cy="246" r="1.8" fill="#91B5FF"/>
+<text x="634" y="280" font-family="IBM Plex Mono, monospace" font-size="10" fill="#91B5FF" fill-opacity="0.75" text-anchor="middle" letter-spacing="0.12em">AP-03</text>
+<rect x="150" y="250" width="13" height="9" rx="2" fill="#91B5FF" fill-opacity="0.55"/>
+<rect x="300" y="180" width="13" height="9" rx="2" fill="#91B5FF" fill-opacity="0.55"/>
+<rect x="250" y="400" width="13" height="9" rx="2" fill="#91B5FF" fill-opacity="0.55"/>
+<rect x="430" y="350" width="13" height="9" rx="2" fill="#91B5FF" fill-opacity="0.55"/>
+<rect x="520" y="430" width="13" height="9" rx="2" fill="#91B5FF" fill-opacity="0.55"/>
+<rect x="620" y="240" width="13" height="9" rx="2" fill="#91B5FF" fill-opacity="0.55"/>
+<rect x="700" y="330" width="13" height="9" rx="2" fill="#91B5FF" fill-opacity="0.55"/>
+<rect x="400" y="140" width="13" height="9" rx="2" fill="#91B5FF" fill-opacity="0.55"/>
+<rect x="600" y="400" width="13" height="9" rx="2" fill="#91B5FF" fill-opacity="0.55"/>
+<path d="M180 204 H104 V464 H404 V372 M404 372 H706 V240 H634" fill="none" stroke="#4F78E8" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="78" y="522" font-family="IBM Plex Mono, monospace" font-size="12" fill="#91B5FF" fill-opacity="0.55" text-anchor="start" letter-spacing="0.12em">COVERAGE PLAN  ·  WIRED BACKHAUL  ·  SEPARATE SSIDS</text>
+</svg>

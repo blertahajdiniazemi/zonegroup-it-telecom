@@ -10,6 +10,9 @@
    ===================================================================== */
 (function () {
   "use strict";
+  /* ZONE GROUP i18n: Albanian text -> visitor's language (zg/zg-i18n.js) */
+  var zgT = (window.ZGI18N && window.ZGI18N.t) || function (s) { return s; };
+
 
   var CFG = window.ZONE_IT || {};
   var T = CFG.TEXT || {};
@@ -475,28 +478,28 @@
 
   function composeMessage() {
     var lines = [];
-    lines.push(F.subject || "Kërkesë për ofertë");
+    lines.push(F.subject || zgT("Kërkesë për ofertë"));
     lines.push("");
-    lines.push("Emri: " + el("q-name").value.trim());
+    lines.push(zgT("Emri: ") + el("q-name").value.trim());
 
     var company = el("q-company").value.trim();
-    if (company) lines.push("Kompania: " + company);
+    if (company) lines.push(zgT("Kompania: ") + company);
 
-    lines.push("Telefoni: " + el("q-phone").value.trim());
+    lines.push(zgT("Telefoni: ") + el("q-phone").value.trim());
 
     var email = el("q-email").value.trim();
-    if (email) lines.push("Email: " + email);
+    if (email) lines.push(zgT("Email: ") + email);
 
     var location = el("q-location").value.trim();
-    if (location) lines.push("Lokacioni: " + location);
+    if (location) lines.push(zgT("Lokacioni: ") + location);
 
-    lines.push("Lloji i objektit: " + el("q-object").value);
-    lines.push("Shërbimet: " + selectedPicks().join(", "));
+    lines.push(zgT("Lloji i objektit: ") + el("q-object").value);
+    lines.push(zgT("Shërbimet: ") + selectedPicks().join(", "));
 
     var message = el("q-message").value.trim();
     if (message) {
       lines.push("");
-      lines.push("Përshkrimi:");
+      lines.push(zgT("Përshkrimi:"));
       lines.push(message);
     }
 
