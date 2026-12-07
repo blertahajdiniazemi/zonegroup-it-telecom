@@ -1368,8 +1368,10 @@ a.quote__direct-value:hover { color: var(--foreground); }
 
 .field-group textarea { resize: vertical; min-height: 96px; }
 
+/* Form hints: muted but readable (5:1 on the field), same treatment
+   on every Zone Group form. */
 .field-group input::placeholder,
-.field-group textarea::placeholder { color: rgba(244, 247, 255, 0.28); }
+.field-group textarea::placeholder { color: #808491; opacity: 1; }
 
 .field-group input:focus,
 .field-group select:focus,
